@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="tela_1.css">
+    <title>Tela 1</title>
+    <style>
+
+
+* {
+    margin: 1;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+.dashboard {
+  display: grid;
+  grid-template-columns: 4fr 1.5fr;
+  gap: 20px;
+}
+
+section, aside > div {
+  background: #e4f0ff;
+  border-radius: 10px;
+  padding: 40px;
+}
+
+.lista-produtos {
+  display: flex;
+  gap: 50px;
+}
+
+</style>
+</head>
+<body>
+    <main class="dashboard">
+
+  <section class="topo">
+    <div class="boas-vindas">
+      <img class="img_robo" src="robo.png" width: 80px>
+      <h2>Olá, tudo bem?</h2>
+      <p>Como posso ajudar hoje?</p>
+      <button>Fale comigo!</button>
+    </div>
+
+    <div class="acoes">
+      <button>Quero comprar material</button>
+      <button>Quero comprar serviço</button>
+      <button>Consultar fluxo</button>
+      <button>Status requisições</button>
+    </div>
+  </section>
+
+  <section class="produtos">
+    <h3>Baseado em suas últimas compras</h3>
+    <div class="lista-produtos">
+      <div class="produto">Item 1</div>
+      <div class="produto">Item 2</div>
+      <div class="produto">Item 3</div>
+    </div>
+  </section>
+
+  <section class="status">
+    <h3>Baseado em suas últimas </h3>
+    <div class="linha-status">Pedido 1</div>
+    <div class="linha-status">Pedido 2</div>
+  </section>
+
+  <aside class="sidebar">
+    <div class="pedidos">Pedidos recentes</div>
+    <div class="mensagens">Mensagens</div>
+    <div class="transacoes">Transações</div>
+  </aside>
+</main>
+</body>
+</html>
